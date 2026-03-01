@@ -22,8 +22,8 @@ A local-first web application that helps identify and reframe unhelpful thinking
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/cbt-reframes.git
-cd cbt-reframes
+git clone https://github.com/yourusername/CBTReframesHelper.git
+cd CBTReframesHelper
 
 # Create virtual environment
 python3 -m venv .venv
