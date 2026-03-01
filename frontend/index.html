@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CBT Reframes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>CBT Reframe Helper</h1>
+      <p>Enter an unhelpful thought and get suggested thinking styles and short reframes.</p>
+      <textarea id="thought" placeholder="I always mess up presentations..." rows="4"></textarea>
+      <button id="analyze">Analyze</button>
+      <section id="results" class="hidden">
+        <h2>Detected Thinking Styles</h2>
+        <ul id="styles"></ul>
+        <h2>Suggested Reframes</h2>
+        <ol id="reframes"></ol>
+        <section id="llm-info" class="llm-info">
+          <details>
+            <summary id="llm-status">LLM Status</summary>
+            <div id="llm-details" class="llm-details"></div>
+          </details>
+        </section>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "all_or_nothing",
+    "label": "All-or-Nothing Thinking",
+    "description": "Seeing things in black-and-white terms, no middle ground.",
+    "keywords": ["always", "never", "completely", "forever", "perfect"],
+    "patterns": ["\\b(or\\s+not)\\b", "\\ball\\b", "\\bnever\\b"],
+    "reframes": [
+      "Sometimes things go well and sometimes they don't — what would be a more balanced thought than '{thought}'?",
+      "Even if it's not perfect, what would be a 'good enough' version of this thought?"
+    ]
+  },
+  {
+    "id": "catastrophizing",
+    "label": "Catastrophizing",
+    "description": "Expecting the worst possible outcome without evidence.",
+    "keywords": ["end of the world", "disaster", "ruined", "hopeless", "fall apart"],
+    "patterns": ["\\bworst\\b", "\\bdisaster\\b", "\\bcan't\\s+handle\\b"],
+    "reframes": [
+      "What's a less catastrophic way to view '{thought}'?",
+      "What's one small step you could take that might improve this situation?"
+    ]
+  },
+  {
+    "id": "overgeneralizing",
+    "label": "Overgeneralizing",
+    "description": "Making broad conclusions from a single event.",
+    "keywords": ["always", "never", "everyone", "nobody", "every time"],
+    "patterns": ["\\b(always|never|everyone|nobody|every\\s+time)\\b"],
+    "reframes": [
+      "Is there an example that doesn't fit '{thought}'?",
+      "Could this be specific to one situation rather than all situations?"
+    ]
+  },
+  {
+    "id": "mind_reading",
+    "label": "Mind Reading",
+    "description": "Assuming you know what others are thinking.",
+    "keywords": ["they think", "they must think", "he thinks", "she thinks", "people know"],
+    "patterns": ["\\bthey\\s+(think|must|believe)\\b", "\\b(he|she)\\s+must\\b", "\\bpeople\\s+(know|think)\\b"],
+    "reframes": [
+      "What would you need to know to be sure about others' thoughts instead of assuming?",
+      "Could there be another, less certain interpretation of the situation than '{thought}'?"
+    ]
+  },
+  {
+    "id": "personalization",
+    "label": "Personalization",
+    "description": "Blaming yourself for events outside your control.",
+    "keywords": ["my fault", "it's my fault", "i ruined", "i caused", "because of me"],
+    "patterns": ["\\bmy fault\\b", "\\bit'?s my fault\\b", "\\bbecause of me\\b"],
+    "reframes": [
+      "What parts of this situation were outside your control?",
+      "What evidence suggests others or circumstances also contributed?"
+    ]
+  },
+  {
+    "id": "shoulds",
+    "label": "Should Statements",
+    "description": "Rigid rules about how you or others should behave.",
+    "keywords": ["should", "must", "ought to", "have to", "supposed to"],
+    "patterns": ["\\bshould\\b", "\\bmust\\b", "\\boughts\\s+to\\b", "\\bhave\\s+to\\b"],
+    "reframes": [
+      "What would be a more flexible or compassionate way to think about '{thought}'?",
+      "Is there a principle behind the 'should' that could be rephrased into a preference?"
+    ]
+  },
+  {
+    "id": "emotional_reasoning",
+    "label": "Emotional Reasoning",
+    "description": "Assuming something is true because it feels true, without evidence.",
+    "keywords": ["feel", "feels like", "i feel like", "it feels", "seems"],
+    "patterns": ["\\bfeel\\s+(like|that)\\b", "\\bfeels\\b", "\\bit\\s+seems\\b"],
+    "reframes": [
+      "What does the evidence say, apart from how you feel right now?",
+      "Feelings are real, but are they facts? What would a neutral observer see?"
+    ]
+  },
+  {
+    "id": "fortune_telling",
+    "label": "Fortune Telling",
+    "description": "Predicting the future negatively without evidence.",
+    "keywords": ["will fail", "going to", "won't work", "i know", "definitely"],
+    "patterns": ["\\bwill\\s+(fail|happen|occur)\\b", "\\bgoing\\s+to\\b", "\\bwon't\\s+work\\b"],
+    "reframes": [
+      "You're not a fortune teller — what outcomes are actually possible?",
+      "What would need to happen for this to turn out okay?"
+    ]
+  },
+  {
+    "id": "labeling",
+    "label": "Labeling",
+    "description": "Assigning rigid, global labels to yourself or others.",
+    "keywords": ["i'm", "i am a", "i'm such a", "he's a", "she's a"],
+    "patterns": ["\\bi'?m\\s+(a\\s+)?(failure|loser|stupid|incompetent|bad)\\b", "\\b(he|she)\\s+is\\s+a\\s+(failure|jerk)\\b"],
+    "reframes": [
+      "That's a label, not a full description. What would be more specific and accurate?",
+      "You're a person who had a difficult moment, not a total identity defined by it."
+    ]
+  },
+  {
+    "id": "mental_filtering",
+    "label": "Mental Filtering",
+    "description": "Focusing only on the negative details while ignoring positive ones.",
+    "keywords": ["only", "nothing good", "just", "only negative", "all bad"],
+    "patterns": ["\\bonly\\s+(bad|negative)\\b", "\\bnothing\\s+good\\b", "\\ball\\s+bad\\b"],
+    "reframes": [
+      "You're focusing on one negative detail. What are some positive or neutral parts of this?",
+      "If this were happening to a friend, what would you notice besides the negative?"
+    ]
+  },
+  {
+    "id": "disqualifying_positive",
+    "label": "Disqualifying the Positive",
+    "description": "Dismissing positive experiences as exceptions, flukes, or not counting.",
+    "keywords": ["doesn't count", "that doesn't matter", "just luck", "doesn't mean anything", "coincidence"],
+    "patterns": ["\\bdoesn'?t\\s+(count|matter)\\b", "\\bjust\\s+(luck|coincidence)\\b"],
+    "reframes": [
+      "That positive thing you're dismissing—could it be genuine evidence that contradicts your negative thought?",
+      "If you're discounting positive evidence, where does that leave you?"
+    ]
+  },
+  {
+    "id": "magnification_minimization",
+    "label": "Magnification/Minimization",
+    "description": "Exaggerating the importance of negative events while shrinking positive ones.",
+    "keywords": ["huge", "terrible", "worst", "tiny", "insignificant", "big deal"],
+    "patterns": ["\\b(huge|terrible|awful|big)\\s+(deal|mistake)\\b", "\\b(insignificant|tiny|minor)\\b"],
+    "reframes": [
+      "You're making this bigger (or smaller) than it probably is. What's a more realistic perspective?",
+      "On a scale of 1-10, how significant is this really in the long term?"
+    ]
+  },
+  {
+    "id": "jumping_to_conclusions",
+    "label": "Jumping to Conclusions",
+    "description": "Making negative assumptions without sufficient evidence.",
+    "keywords": ["obviously", "clearly", "definitely", "i know", "no doubt"],
+    "patterns": ["\\bobviously\\b", "\\bclearly\\b", "\\bdefinitely\\b", "\\bno\\s+doubt\\b"],
+    "reframes": [
+      "You're drawing a conclusion without enough information. What other possibilities are there?",
+      "What would you need to know to be more certain before jumping to this conclusion?"
+    ]
+  },
+  {
+    "id": "blame",
+    "label": "Blame",
+    "description": "Blaming others for problems while avoiding your own role, or vice versa.",
+    "keywords": ["it's their fault", "they did this", "they should have", "it's all them"],
+    "patterns": ["\\bit'?s\\s+(their|his|her)\\s+fault\\b", "\\bthey\\s+did\\b"],
+    "reframes": [
+      "What role might each person, including you, have played in this situation?",
+      "Instead of blame, what can you learn or do differently going forward?"
+    ]
+  },
+  {
+    "id": "rumination",
+    "label": "Rumination/Worry",
+    "description": "Repetitively going over problems without finding solutions.",
+    "keywords": ["can't stop thinking", "keep thinking about", "worried", "anxious", "what if"],
+    "patterns": ["\\b(can't|can not)\\s+stop\\s+(thinking|worrying)\\b", "\\bwhat\\s+if\\b", "\\bkeep\\s+thinking\\b"],
+    "reframes": [
+      "You're caught in a worry loop. Can you take one small action instead of replaying this?",
+      "What's one thing you can actually control or influence here?"
+    ]
+  },
+  {
+    "id": "catastrophising",
+    "label": "Catastrophising",
+    "description": "Viewing something as awful, terrible, or intolerable.",
+    "keywords": ["awful", "terrible", "can't stand", "unbearable", "horrible"],
+    "patterns": ["\\b(awful|terrible|horrible|unbearable)\\b", "\\bcan'?t\\s+stand\\b"],
+    "reframes": [
+      "This is difficult, but is it truly unbearable? What have you handled before?",
+      "What would make this situation more bearable, even if not perfect?"
+    ]
+  }
+]
